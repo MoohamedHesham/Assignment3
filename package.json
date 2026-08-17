@@ -1,0 +1,16 @@
+{
+  "name": "assignment3",
+  "version": "1.0.0",
+  "description": "Assignment 3",
+  "main": "index.js",
+  "scripts": {
+    "start": "node .",
+    "start:watch": "node --watch .",
+    "start:nodemon": "nodemon ."
+  },
+  "author": "Mohamed Hesham",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
